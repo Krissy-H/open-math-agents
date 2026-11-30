@@ -1,0 +1,39 @@
+11:42:06 merger: batch-check requested (last run started 101 min ago)
+11:42:33 #150600 run 46407900909.1: 5s  Tphases=pr=0 refs=4 decide=4 lint=4 end=5exit 0 
+11:42:37 #146048 run 46386067410.1: 11s  Tphases=pr=0 refs=3 decide=5 lint=5 end=11exit 0 REJECTED
+11:42:39 #150588 run 46407068387.1: 12s  Tphases=pr=0 refs=3 decide=6 lint=6 end=12exit 0 REJECTED
+11:42:39 #150589 run 46407050193.1: 12s  Tphases=pr=0 refs=3 decide=5 lint=5 end=12exit 0 REJECTED
+11:42:40 #147247 run 46391101870.1: 13s  Tphases=pr=0 refs=4 decide=7 lint=7 end=13exit 0 REJECTED
+11:42:42 #150292 run 46407071744.1: 15s  Tphases=pr=0 refs=4 decide=6 lint=6 end=15exit 0 REJECTED
+11:42:46 #151451 run 46411263482.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+11:42:47 #151476 run 46411382606.1: 5s  Tphases=pr=0 refs=2 decide=2 lint=2 end=5exit 0 
+11:42:54 #150895 run 46409681798.1: 16s  Tphases=pr=0 refs=4 decide=6 lint=6 end=16exit 0 REJECTED
+11:42:55 #151443 run 46411639029.1: 17s  Tphases=pr=0 refs=2 decide=3 lint=3 end=17exit 0 REJECTED
+11:43:00 #151657 run 46411639504.1: 17s  Tphases=pr=0 refs=8 decide=9 lint=9 end=17exit 0 REJECTED
+11:43:04 #151555 run 46411687592.1: 23s  Tphases=pr=0 refs=5 decide=7 lint=7 end=22exit 1  (comment refused, retried later)
+    gh: Server Error (HTTP 502)
+    Tphases=pr=0 refs=5 decide=7 lint=7 end=22
+11:43:15 #104717 run 46312661994.1: 102s  Tphases=pr=0 refs=10 decide=10 lintprep=30 indexed=31 lint=31 orderstart=31 orderclear=31 premerge=31 merged=101 end=102exit 0 merged by git
+11:43:16 #104180 run 46325757881.1: 99s group commit: 3 merges fetch=12.891074971s build=.787666424s push=6.451912387s builder=index slot=2 requests=3 Tphases=pr=0 refs=8 decide=8 lintprep=20 indexed=22 lint=22 orderstart=22 orderclear=22 premerge=22 merged=97 end=99exit 0 merged by git
+11:43:17 #104276 run 46336703949.1: 95s  Tphases=pr=0 refs=10 decide=10 lintprep=23 indexed=23 lint=23 orderstart=23 orderclear=24 premerge=24 merged=92 end=95exit 0 merged by git
+11:43:23 #151555 run 46411687592.1: 2s  Tphases=pr=0 end=2exit 0 
+11:43:44 #92235 run 46411573175.1: 22s  Tphases=pr=0 refs=4 decide=4 lintprep=14 indexed=14 lint=17 end=22exit 0 REJECTED
+11:43:50 #148800 run 46411853517.1: 12s  Tphases=pr=0 refs=4 decide=6 lint=6 end=12exit 0 REJECTED
+11:43:51 #89993 run 46411457648.1: 13s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=7 end=13exit 0 REJECTED
+11:43:57 #151396 run 46411874599.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
+11:44:06 #151692 run 46411858143.1: 13s  Tphases=pr=0 refs=3 decide=4 lint=4 end=13exit 0 REJECTED
+11:44:13 #151471 run 46411898330.1: 5s  Tphases=pr=0 refs=4 decide=4 lint=4 end=5exit 0 
+11:44:23 #76972 run b76972-cbb6ab6c5035.3: 23s  Tphases=pr=0 refs=9 decide=9 lintprep=11 indexed=11 lint=16 end=23exit 0 REJECTED
+11:44:29 #151423 run 46411673504.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 
+11:44:43 #128666 run 46411986458.1: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+11:45:01 #151575 run 46411629932.1: 6s  Tphases=pr=0 refs=5 decide=6 lint=6 end=6exit 0 
+11:45:03 #151566 run 46412026835.1: 9s  Tphases=pr=0 refs=8 decide=9 lint=9 end=9exit 0 REJECTED
+without a comment
+11:45:11 #151666 run 46412060443.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
+11:45:12 #128490 run 46412059746.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+11:46:00 #128637 run 46412187340.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
+11:46:17 #151781 run 46412206072.1: 7s  Tphases=pr=0 refs=5 decide=6 lint=6 end=7exit 0 
+11:46:20 #151620 run 46412218242.1: 9s  Tphases=pr=0 refs=3 decide=4 lint=4 end=9exit 0 REJECTED
+11:46:27 #151494 run 46411898368.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
